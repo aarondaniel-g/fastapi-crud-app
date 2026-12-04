@@ -126,20 +126,11 @@ Through this project, I gained practical knowledge of:
 - Database connectivity and session management
 - SQLAlchemy ORM
 - Pydantic models and data validation
-- Dependency injection
 - CORS middleware
 - Environment variable management
 - API testing using Swagger UI
 - Backend project organization
 
-## Future Improvements
-
-- User authentication and authorization
-- Improved error handling
-- Search and filtering
-- Pagination
-- Automated API testing
-- Cloud deployment
 
 ## Project Status
 
